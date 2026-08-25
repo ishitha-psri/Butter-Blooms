@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Butter and Blooms | Baked with love</title>
+  <meta name="description" content="Butter and Blooms — a family bakery serving warm loaves, cookies, and cakes from our kitchen to yours." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Butter and Blooms home"><span class="brand-mark" aria-hidden="true">*</span><span>Butter &amp; Blooms</span></a>
+    <nav aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a><a href="menu.html">Menu</a><a href="story.html">Our Story</a><a href="#contact">Contact Us</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow">Small batch · Big heart</p>
+        <h1 id="hero-title">Baked for<br /><span class="hero-spark">your table.</span></h1>
+        <p>Handmade loaves, joyful cakes, and sweet little moments from our family kitchen to yours.</p>
+      </div>
+    </section>
+    <section class="section" id="branches" aria-labelledby="branches-title">
+      <div class="section-heading"><p class="eyebrow">Come say hello</p><h2 id="branches-title">Find your nearest <em>oven.</em></h2><p>Every Butter and Blooms branch is a little different, but the welcome is always warm.</p></div>
+      <div class="outlet-grid">
+        <img class="outlet-image" src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Bright bakery outlet with wooden tables and warm lights" />
+        <div class="branch-list">
+          <div class="branch"><h3>Meadow Lane</h3><p>14 Meadow Lane · Mon–Sun, 7am–7pm</p></div>
+          <div class="branch"><h3>Bluebell Market</h3><p>8 Bluebell Street · Mon–Sat, 8am–8pm</p></div>
+          <div class="branch"><h3>Riverside Corner</h3><p>22 Riverside Walk · Tue–Sun, 7am–6pm</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="granny-title">
+      <div class="granny-section">
+        <div class="granny-stage" aria-label="Animated illustration of our baking grandmother">
+          <div class="granny"><div class="granny-hair"></div><div class="granny-head"><div class="granny-glasses"></div><div class="granny-smile"></div></div><div class="granny-arm left"></div><div class="granny-arm right"></div><div class="granny-body"></div><div class="granny-tray"></div></div>
+        </div>
+        <div class="granny-copy"><p class="eyebrow">The heart of the kitchen</p><h2 id="granny-title">Say hello to <em>Gran.</em></h2><p>She started it all with a wooden spoon, a humming tune, and a belief that there is no better gift than something freshly baked.</p><a class="stamp" href="story.html">Meet her in our story</a></div>
+      </div>
+    </section>
+  </main>
+  <footer id="contact"><strong>Butter &amp; Blooms</strong><span>Fresh from our oven, with love.</span><span>hello@butterandblooms.com</span></footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Butter and Blooms | Baked with love</title>
+  <meta name="description" content="Butter and Blooms — a family bakery serving warm loaves, cookies, and cakes from our kitchen to yours." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --cream: #eef7ff;
+      --paper: #ffffff;
+      --ink: #203650;
+      --muted: #5c7085;
+      --coral: #3c78b8;
+      --coral-dark: #245789;
+      --butter: #b9dcff;
+      --sage: #9ec4df;
+      --line: rgba(32, 54, 80, 0.14);
+      --shadow: 0 18px 50px rgba(42, 92, 135, 0.14);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--cream);
+      font-family: "DM Sans", sans-serif;
+      line-height: 1.65;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 78px;
+      padding: 0 6vw;
+      background: rgba(238, 247, 255, 0.92);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(12px);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 1.3rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 34px;
+      height: 34px;
+      place-items: center;
+      color: var(--ink);
+      background: var(--butter);
+      border-radius: 50% 50% 50% 8px;
+      font-family: Georgia, serif;
+      font-size: 1.2rem;
+      transform: rotate(-10deg);
+    }
+
+    nav { display: flex; gap: clamp(18px, 3vw, 42px); }
+    nav a {
+      position: relative;
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    nav a::after {
+      position: absolute;
+      right: 0;
+      bottom: -8px;
+      left: 0;
+      height: 2px;
+      background: var(--coral);
+      content: "";
+      transform: scaleX(0);
+      transition: transform 180ms ease;
+    }
+    nav a:hover, nav a:focus-visible { color: var(--coral-dark); }
+    nav a:hover::after, nav a:focus-visible::after { transform: scaleX(1); }
+
+    .hero {
+      display: grid;
+      min-height: 430px;
+      padding: 75px 6vw 78px;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 87% 16%, rgba(185, 220, 255, 0.72) 0 105px, transparent 106px),
+        radial-gradient(circle at 92% 87%, rgba(158, 196, 223, 0.62) 0 145px, transparent 146px),
+        var(--cream);
+      place-items: center;
+      text-align: center;
+    }
+
+    .hero-content { max-width: 790px; animation: rise 700ms ease both; }
+    .eyebrow {
+      margin: 0 0 17px;
+      color: var(--coral-dark);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+    h1, h2 { font-family: "Playfair Display", Georgia, serif; font-weight: 500; line-height: 1.08; }
+    h1 {
+      margin: 0;
+      font-size: clamp(3rem, 7vw, 6.25rem);
+      letter-spacing: -0.04em;
+    }
+    .hero p {
+      max-width: 540px;
+      margin: 22px auto 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+    .hero-spark { color: var(--coral); font-style: italic; }
+
+    .story-section {
+      padding: 86px 6vw 100px;
+      background: var(--paper);
+    }
+    .story-wrap {
+      display: grid;
+      grid-template-columns: minmax(220px, 0.75fr) minmax(0, 1.45fr);
+      gap: clamp(42px, 8vw, 130px);
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+    .story-heading { position: sticky; top: 120px; align-self: start; }
+    .story-heading h2 { margin: 0; font-size: clamp(2.7rem, 5vw, 4.6rem); }
+    .story-heading h2 em { color: var(--coral); }
+    .stamp {
+      display: inline-block;
+      margin-top: 28px;
+      padding: 10px 16px;
+      border: 1px solid var(--line);
+      border-radius: 2px;
+      color: var(--muted);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      transform: rotate(-3deg);
+    }
+    .story-copy {
+      padding: clamp(28px, 5vw, 55px);
+      background: var(--cream);
+      border: 1px solid rgba(51, 42, 41, 0.08);
+      border-radius: 3px;
+      box-shadow: var(--shadow);
+    }
+    .story-copy p { margin: 0 0 20px; color: var(--muted); }
+    .story-copy p:first-child::first-letter {
+      float: left;
+      margin: 7px 9px 0 0;
+      color: var(--coral);
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 4.25rem;
+      line-height: 0.72;
+    }
+    .closing {
+      margin-top: 34px !important;
+      padding-top: 26px;
+      border-top: 1px solid var(--line);
+      color: var(--ink) !important;
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(1.2rem, 2vw, 1.55rem);
+      font-style: italic;
+      line-height: 1.35;
+    }
+    footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 25px 6vw;
+      color: var(--muted);
+      background: var(--butter);
+      font-size: 0.82rem;
+    }
+    footer strong { color: var(--ink); font-family: "Playfair Display", Georgia, serif; font-size: 1rem; }
+
+    @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+    @media (max-width: 700px) {
+      .site-header { align-items: flex-start; flex-direction: column; gap: 16px; padding-top: 19px; padding-bottom: 19px; }
+      nav { width: 100%; justify-content: space-between; gap: 8px; }
+      nav a { font-size: 0.63rem; }
+      .hero { min-height: 420px; padding-top: 55px; }
+      .story-section { padding-top: 60px; }
+      .story-wrap { grid-template-columns: 1fr; gap: 35px; }
+      .story-heading { position: static; }
+      .story-heading h2 { max-width: 390px; }
+      footer { align-items: flex-start; flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Butter and Blooms home">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span>Butter &amp; Blooms</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#story">Our Story</a>
+      <a href="#contact">Contact Us</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow">Small batch · Big heart</p>
+        <h1 id="hero-title">Baked for<br /><span class="hero-spark">your table.</span></h1>
+        <p>Handmade loaves, joyful cakes, and sweet little moments from our family kitchen to yours.</p>
+      </div>
+    </section>
+
+    <section class="story-section" id="story" aria-labelledby="story-title">
+      <div class="story-wrap">
+        <div class="story-heading">
+          <p class="eyebrow">A little about us</p>
+          <h2 id="story-title">Our <em>story</em> is still warm.</h2>
+          <span class="stamp">Est. with love</span>
+        </div>
+        <article class="story-copy">
+          <p>It all began in a small kitchen, decades ago, with flour-dusted hands and a recipe passed down like a secret worth keeping. Our grandmother believed that bread wasn't just made — it was <em>given</em>, one warm loaf at a time, to neighbours who became family and family who never really left.</p>
+          <p>Every morning before sunrise, she'd hum old tunes while kneading dough, teaching her children (and later, her grandchildren) that patience was the real secret ingredient. Recipes were never written down — they lived in the way she pinched the dough, the smell that told her it was ready, the sound of a perfect crust cooling on the counter.</p>
+          <p>Today, we carry that same kitchen with us — just a little bigger, a little busier, but never any less loving. Every cookie, cake, and loaf we bake still follows her hands, her heart, and her hums. Because for us, baking was never just about the food. It was about home.</p>
+          <p class="closing">From our family to yours — welcome to the table.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <strong>Butter &amp; Blooms</strong>
+    <span id="menu">Fresh from our oven, with love.</span>
+    <span>hello@butterandblooms.com</span>
+  </footer>
+</body>
+</html>
